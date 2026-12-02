@@ -18,6 +18,24 @@ export type Project = {
 
 export const projects: Project[] = [
   {
+    slug: "winq",
+    name: "Winq",
+    blurb: "Gaze focus for the Mac: look at a window and it's focused",
+    description:
+      "A menu-bar Mac app I designed, built and ship. It reads your head and eyes from the built-in camera, focuses the screen or window you look at, puts the pointer there, and keeps learning from your clicks. Video never leaves the Mac. Winq 2 adds Winq Intelligence (where you left off, meeting catch-up, interruptions that wait for your break), a channel for coding agents like Claude Code and Cursor to ask you questions without breaking your focus, and accounts, billing and a metered AI proxy on Cloudflare.",
+    featured: true,
+    domains: ["ai", "devtools"],
+    role: "Founder",
+    link: "https://winq.ing",
+    favicon: "https://winq.ing/assets/icon.png",
+    stack: ["Rust", "Tauri", "Swift", "Apple Vision", "React", "SQLite", "Cloudflare Workers", "Hono", "Claude API", "Polar"],
+    metrics: [
+      { label: "Latest release", value: "v2.0" },
+      { label: "Gaze focus", value: "Free" },
+      { label: "Video off-device", value: "0 frames" },
+    ],
+  },
+  {
     slug: "crcl",
     name: "CRCL",
     blurb: "Events platform, architected and led end-to-end",
@@ -98,6 +116,17 @@ export const projects: Project[] = [
     company: "Dbrandria",
     stack: ["Node.js", "Nginx", "Docker"],
     metrics: [{ label: "Sites served", value: "20+" }],
+  },
+  {
+    slug: "underhood",
+    name: "Underhood",
+    blurb: "In progress",
+    description: "Something new I'm building. More here soon.",
+    featured: true,
+    domains: [],
+    role: "In progress",
+    github: "https://github.com/Mahmoudgalalz/underhood",
+    stack: [],
   },
   {
     slug: "surge-action",
