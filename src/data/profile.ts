@@ -18,7 +18,7 @@ export const profile = {
     github: "https://github.com/mahmoudgalalz",
     linkedin: "https://linkedin.com/in/mahmoudgalalz",
     x: "https://links.kroking.dev/x",
-    resume: "https://links.kroking.dev",
+    resume: "https://links.kroking.dev/resume",
   },
 } as const;
 
