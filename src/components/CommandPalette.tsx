@@ -47,7 +47,7 @@ function buildItems(toast: (m: string) => void): Item[] {
       href: profile.links.github,
       external: true,
     },
-    { id: "l-resume", group: "Elsewhere", label: "Resume", hint: "links.kroking.dev", href: profile.links.resume, external: true },
+    { id: "l-resume", group: "Elsewhere", label: "Resume", hint: "links.kroking.dev/resume", href: profile.links.resume, external: true },
     { id: "l-in", group: "Elsewhere", label: "LinkedIn", href: profile.links.linkedin, external: true },
     { id: "l-x", group: "Elsewhere", label: "X", href: profile.links.x, external: true },
     {
