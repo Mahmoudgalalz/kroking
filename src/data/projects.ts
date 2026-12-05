@@ -18,6 +18,25 @@ export type Project = {
 
 export const projects: Project[] = [
   {
+    slug: "underhood",
+    name: "Underhood",
+    blurb: "A browser game: restore a 3D city an AI built and nobody reviewed",
+    description:
+      "Developers fix a glowing 3D city that an AI wrote and nobody understood, and learn the fundamentals, plus how to brief, review and verify AI-written code, along the way. Every flaw runs for real in an in-browser sandbox and plays out in the city, and Echo, a deliberately overconfident AI sidekick, gets things wrong for you to catch. Pitch: your AI can only do what you've proven you can do yourself.",
+    featured: true,
+    domains: ["ai", "devtools"],
+    role: "Founder",
+    link: "https://underhood.kroking.dev",
+    favicon: "/projects/underhood.svg",
+    github: "https://github.com/Mahmoudgalalz/underhood",
+    stack: ["Next.js", "React Three Fiber", "Cloudflare Workers", "D1", "Claude API", "Drizzle", "Monaco", "Turborepo"],
+    metrics: [
+      { label: "Missions", value: "24" },
+      { label: "Code flaws to catch", value: "36" },
+      { label: "Districts open", value: "3" },
+    ],
+  },
+  {
     slug: "winq",
     name: "Winq",
     blurb: "Gaze focus for the Mac: look at a window and it's focused",
@@ -116,17 +135,6 @@ export const projects: Project[] = [
     company: "Dbrandria",
     stack: ["Node.js", "Nginx", "Docker"],
     metrics: [{ label: "Sites served", value: "20+" }],
-  },
-  {
-    slug: "underhood",
-    name: "Underhood",
-    blurb: "In progress",
-    description: "Something new I'm building. More here soon.",
-    featured: true,
-    domains: [],
-    role: "In progress",
-    github: "https://github.com/Mahmoudgalalz/underhood",
-    stack: [],
   },
   {
     slug: "surge-action",
