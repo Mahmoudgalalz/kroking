@@ -41,6 +41,14 @@ export default function Nav({ path }: { path: string }) {
             </a>
           );
         })}
+        <a
+          href={profile.links.resume}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="rounded-md px-2.5 py-1 text-[11px] font-medium text-amber-300/80 transition-colors duration-150 hover:bg-amber-400/10 hover:text-amber-200"
+        >
+          Resume ↗
+        </a>
         <CommandPalette />
       </nav>
     </header>
